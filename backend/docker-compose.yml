@@ -1,0 +1,29 @@
+services:
+  gymmaestro-app:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres-db
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres-db:5432/gymmaestro_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: fadil071100
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+    networks:
+      - gymmaestro-net
+
+  postgres-db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: gymmaestro_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: fadil071100
+    ports:
+      - "5432:5432"
+    networks:
+      - gymmaestro-net
+
+networks:
+  gymmaestro-net:
+    driver: bridge

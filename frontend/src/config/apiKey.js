@@ -1,0 +1,26 @@
+export const API_URL = '/v1'
+
+export const LOGIN_PATH = '/auth/login'
+
+export const REGISTER_ADMIN = '/auth/register/admin'
+export const REGISTER_CASHIER = '/auth/register/cashier'
+export const REGISTER_USER = '/auth/register/user'
+export const RESET_PASSWORD = '/auth/reset-password'
+export const VERIFY_EMAIL = '/auth/verify-email'
+export const REGISTER_TRAINER = '/trainer'
+
+export const REPORTS_SCHEDULES = '/reports/schedules'
+export const SCHEDULE_PDF = '/reports/schedule/pdf'
+export const REPORTS_PRESENCES = '/reports/presences'
+export const PRESENCES_PDF = '/reports/presence/pdf'
+export const REPORTS_FINANCE = '/reports/finance'
+export const FINANCE_PDF = '/reports/finance/pdf'
+
+export const E_TRANSACTION = '/transaction'
+export const E_USERS = '/users'
+export const E_SESSION = '/session'
+export const E_PROMO = '/promo'
+export const E_TRAINER = '/trainer'
+export const E_MEMBER = '/member'
+export const E_SCHEDULE = '/schedules'
+export const E_RESERVATIONS = '/reservations'
